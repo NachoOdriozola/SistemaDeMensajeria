@@ -1,9 +1,5 @@
 ```mermaid
 
----
-title: Diagrama de componentes del servidor
----
-
 flowchart TB
 
 

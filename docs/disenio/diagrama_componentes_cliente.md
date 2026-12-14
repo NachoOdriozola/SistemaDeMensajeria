@@ -1,9 +1,5 @@
 ```mermaid
 
----
-title: Diagrama de componentes del cliente
----
-
 flowchart TB
 
 
